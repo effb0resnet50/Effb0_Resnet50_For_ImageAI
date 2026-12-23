@@ -1,0 +1,15 @@
+# Exact versions of the final run (Google Colab, Tesla T4, December 2026).
+# Python 3.13.18, CUDA 13.0 (torch 2.14.1+cu130, torchvision 0.29.1+cu130).
+# torch, torchvision, numpy, scikit-learn and Pillow: recorded by the run itself.
+# scipy, pandas, matplotlib, tabulate and gdown: package list published by Google
+# for the Colab runtime of 16 December 2026 (github.com/googlecolab/backend-info).
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+Pillow==13.0.0
+tabulate==0.9.0
+gdown==5.2.2

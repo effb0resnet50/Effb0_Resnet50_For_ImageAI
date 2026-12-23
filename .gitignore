@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# data, checkpoints and outputs of a run
+*.tar.gz
+*.tgz
+*.pt
+*.npz
+paper_assets*.zip
+fbaigi_progress_*.zip
+fbaigi_tien_do_*.zip
+fbaigi_work*/
